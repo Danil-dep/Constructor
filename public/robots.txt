@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /search/
+Host: https://app.gramotadel.ru
+Sitemap: https://webmaster.yandex.ru/site/https:app.gramotadel.ru:443/settings/access/
